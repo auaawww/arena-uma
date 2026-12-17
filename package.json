@@ -1,0 +1,7 @@
+{
+  "name": "arena-uma",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Арена Ума — Telegram Mini App: дебаты с ИИ-философами",
+  "engines": { "node": ">=18" }
+}
